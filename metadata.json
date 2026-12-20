@@ -1,0 +1,6 @@
+{
+  "name": "Solterra Pure Cooking Oil",
+  "description": "Natural, thoughtfully crafted cooking oil designed for everyday meals, family kitchens, and versatile cooking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
